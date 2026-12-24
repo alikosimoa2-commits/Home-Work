@@ -211,3 +211,93 @@ ul {
 .card-text {
   padding: 14px 20px 30px;
 }
+.news {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 35px;
+  background-color: #e3ebee;
+  border-radius: 8px;
+}
+
+.news-photo {
+  width: 420px;
+  height: 300px;
+}
+
+.news-form {
+  flex-grow: 1;
+}
+
+.news-form input[type="email"] {
+  width: 100%;
+  margin: 16px 0;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.submit {
+  padding: 12px 18px;
+  background-color: #fbbf24;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.submit:hover {
+  transform: scale(1.05);
+} 
+.news {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 35px;
+  background-color: #e3ebee;
+  border-radius: 8px;
+}
+
+.news-photo {
+  width: 420px;
+  height: 300px;
+}
+
+.news-form {
+  flex-grow: 1;
+}
+
+.news-form input[type="email"] {
+  width: 100%;
+  margin: 16px 0;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.submit {
+  padding: 12px 18px;
+  background-color: #fbbf24;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.submit:hover {
+  transform: scale(1.05);
+}
