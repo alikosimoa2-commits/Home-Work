@@ -301,3 +301,67 @@ ul {
 .submit:hover {
   transform: scale(1.05);
 }
+
+footer {
+  padding: 50px 0 20px;
+  background-color: #f8f9fa;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.column {
+  width: 310px;
+}
+
+.column .row {
+  margin: 16px 0;
+}
+
+.mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.end {
+  width: 124px;
+  height: 88px;
+}
+
+.search {
+  display: flex;
+  margin: 10px 0 20px;
+}
+
+.search input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  padding: 0 18px;
+  background-color: #718c99;
+  color: white;
+  border: none;
+}
+
+.copy {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #ccc;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0;
+  padding-top: 16px;
+  border-top: 1px solid #ccc;
+  font-size: 12px;
+}
