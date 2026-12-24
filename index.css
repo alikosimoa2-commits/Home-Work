@@ -127,3 +127,39 @@ ul {
 .btn:hover {
   transform: scale(1.05);
 } 
+
+.blog {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.main-post {
+  width: 495px;
+}
+
+.big-photo {
+  height: 355px;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 495px;
+}
+
+.post {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ali {
+  width: 218px;
+  height: 134px;
+}
+
+.more::before {
+  content: "\25B6  ";
+}
